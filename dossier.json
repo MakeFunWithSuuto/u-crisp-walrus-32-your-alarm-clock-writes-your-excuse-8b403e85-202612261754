@@ -1,7 +1,7 @@
 {
-  "title": "You're Welcome, Dave (6:30 Alarm Label Excuse Note)",
+  "title": "Blame Me, Dave (Use the Other Grandma Alarm Label)",
   "entrypoint": "main.ts",
-  "entry_txt": "Please excuse Kevin for missing the 9:00: he slapped snooze six times on his 6:30 \"fake dentist for Dave's useless standup,\" so I let him sleep. You're welcome, Dave.",
-  "chars": 166,
-  "bytes": 166
+  "entry_txt": "Dave, blame me for Kevin missing your 9:00: after six snooze slaps I silenced the alarm he labeled \"Text Dave Grandma died (use the other one).\"",
+  "chars": 144,
+  "bytes": 144
 }
